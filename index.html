@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Regalo para adri ❤️</title>
+    <link rel="shortcut icon" href="icono.png" type="image/x-icon">
+    <style>
+        :root {
+            --berry: #a51d3a;
+            --pink: #f69ab5;
+            --cream: #fff8ef;
+            --gold: #f4c95d;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            margin: 0;
+            display: grid;
+            place-items: center;
+            overflow-x: hidden;
+            color: #642036;
+            font-family: Georgia, "Times New Roman", serif;
+            background:
+                radial-gradient(circle at 12% 18%, rgba(255, 255, 255, 0.9) 0 4px, transparent 5px),
+                radial-gradient(circle at 88% 72%, rgba(255, 255, 255, 0.75) 0 5px, transparent 6px),
+                linear-gradient(135deg, rgba(255, 255, 255, 0.18) 25%, transparent 25%) 0 0 / 90px 90px,
+                linear-gradient(315deg, rgba(255, 255, 255, 0.12) 25%, transparent 25%) 0 0 / 90px 90px,
+                linear-gradient(135deg, #f8b7c9 0%, #e98ba8 48%, #d96992 100%);
+            position: relative;
+        }
+
+        body::before,
+        body::after {
+            content: "";
+            position: fixed;
+            z-index: -1;
+            width: 180px;
+            height: 180px;
+            border: 18px solid rgba(255, 248, 239, 0.35);
+            border-radius: 50%;
+        }
+
+        body::before {
+            top: -95px;
+            left: -75px;
+        }
+
+        body::after {
+            right: -85px;
+            bottom: -90px;
+        }
+
+        body > header,
+        body > main {
+            width: min(760px, calc(100% - 40px));
+            position: relative;
+        }
+
+        body > header {
+            margin: auto auto 0;
+            padding: 55px 54px 30px;
+            text-align: center;
+            background: var(--cream);
+            border: 3px solid rgba(165, 29, 58, 0.12);
+            border-bottom: 0;
+            border-radius: 28px 28px 0 0;
+            box-shadow: 0 -12px 40px rgba(112, 29, 58, 0.12);
+        }
+
+        body > header::before {
+            content: "";
+            position: absolute;
+            top: 25px;
+            left: 50%;
+            width: 82px;
+            height: 12px;
+            transform: translateX(-50%);
+            border-radius: 20px;
+            background: var(--gold);
+            box-shadow: 0 0 0 5px rgba(244, 201, 93, 0.16);
+        }
+
+        body > header::after {
+            content: "\2665";
+            position: absolute;
+            right: 24px;
+            top: 20px;
+            color: var(--pink);
+            font-size: 26px;
+        }
+
+        h1 {
+            max-width: 620px;
+            margin: 0 auto;
+            color: var(--berry);
+            font-size: clamp(2rem, 6vw, 3.4rem);
+            line-height: 1.08;
+            letter-spacing: -0.04em;
+        }
+
+        body > main {
+            margin: 0 auto auto;
+            padding: 18px 54px 58px;
+            text-align: center;
+            background: var(--cream);
+            border: 3px solid rgba(165, 29, 58, 0.12);
+            border-top: 0;
+            border-radius: 0 0 28px 28px;
+            box-shadow: 0 24px 55px rgba(112, 29, 58, 0.22);
+        }
+
+        main p {
+            max-width: 580px;
+            margin: 0 auto 34px;
+            color: #7b4054;
+            font-size: clamp(1rem, 2.5vw, 1.2rem);
+            line-height: 1.7;
+        }
+
+        main a {
+            display: inline-flex;
+            min-width: 180px;
+            min-height: 52px;
+            margin: 8px;
+            align-items: center;
+            justify-content: center;
+            border: 2px solid var(--berry);
+            border-radius: 999px;
+            color: var(--berry);
+            background: #fff;
+            font-family: Arial, sans-serif;
+            font-weight: 700;
+            text-decoration: none;
+            box-shadow: 0 8px 18px rgba(165, 29, 58, 0.12);
+            transition: transform 180ms ease, box-shadow 180ms ease, background 180ms ease;
+        }
+
+        main a:hover {
+            transform: translateY(-4px) rotate(-1deg);
+            background: #fff0f4;
+            box-shadow: 0 12px 24px rgba(165, 29, 58, 0.2);
+        }
+
+        main .david {
+            color: #fff;
+            background: var(--berry);
+        }
+
+        main .david:hover {
+            background: #bf2a4b;
+        }
+
+        @media (max-width: 560px) {
+            body > header {
+                padding: 48px 24px 24px;
+            }
+
+            body > main {
+                padding: 18px 24px 38px;
+            }
+
+            main a {
+                width: 100%;
+                margin: 8px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Hola adri, queriamos hacerte un regalo David y yo</h1>
+    </header>
+
+    <main>
+        <p>Hemos decidido darte dos regalos que te van a gustar, son muy chulos y artisticos</p>
+
+        <a href="./src/regaloMiguel.html" class="miguel">Mi regalo</a>
+        <a href="./src/regaloDavid.html" class="david">Regalo de david</a>
+    </main>
+</body>
+</html>
